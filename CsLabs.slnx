@@ -1,0 +1,25 @@
+<Solution>
+  <Project Path="sem-1-lab-01-server-monitoring/sem-1-lab-01-server-monitoring/sem-1-lab-01-server-monitoring.csproj" />
+  <Project Path="sem-1-lab-02-server-config/sem-1-lab-02-server-config/sem-1-lab-02-server-config.csproj" />
+  <Project Path="sem-1-lab-02-server-config/sem-1-lab-02-tests/sem-1-lab-02-tests.csproj" />
+  <Project Path="sem-1-lab-03-report-generator/sem-1-lab-03-report-generator/sem-1-lab-03-report-generator.csproj" />
+  <Project Path="sem-1-lab-03-report-generator/sem-1-lab-03-tests/sem-1-lab-03-tests.csproj" />
+  <Project Path="sem-1-lab-04-event-log/sem-1-lab-04-event-log/sem-1-lab-04-event-log.csproj" />
+  <Project Path="sem-1-lab-04-event-log/sem-1-lab-04-tests/sem-1-lab-04-tests.csproj" />
+  <Project Path="sem-1-lab-05-save-manager/sem-1-lab-05-save-manager/sem-1-lab-05-save-manager.csproj" />
+  <Project Path="sem-1-lab-05-save-manager/sem-1-lab-05-tests/sem-1-lab-05-tests.csproj" />
+  <Project Path="sem-1-lab-06-realtime-monitor/sem-1-lab-06-realtime-monitor/sem-1-lab-06-realtime-monitor.csproj" />
+  <Project Path="sem-1-lab-06-realtime-monitor/sem-1-lab-06-tests/sem-1-lab-06-tests.csproj" />
+  <Project Path="sem-1-lab-07-directory-tree/sem-1-lab-07-directory-tree/sem-1-lab-07-directory-tree.csproj" />
+  <Project Path="sem-1-lab-07-directory-tree/sem-1-lab-07-tests/sem-1-lab-07-tests.csproj" />
+  <Project Path="sem-1-lab-08-map-editor/sem-1-lab-08-map-editor/sem-1-lab-08-map-editor.csproj" />
+  <Project Path="sem-1-lab-08-map-editor/sem-1-lab-08-tests/sem-1-lab-08-tests.csproj" />
+  <Project Path="sem-1-lab-09-rpg-character/sem-1-lab-09-rpg-character/sem-1-lab-09-rpg-character.csproj" />
+  <Project Path="sem-1-lab-09-rpg-character/sem-1-lab-09-tests/sem-1-lab-09-tests.csproj" />
+  <Project Path="sem-1-lab-10-game-server/sem-1-lab-10-game-server/sem-1-lab-10-game-server.csproj" />
+  <Project Path="sem-1-lab-10-game-server/sem-1-lab-10-tests/sem-1-lab-10-tests.csproj" />
+  <Project Path="sem-1-lab-11-inventory-stacks/sem-1-lab-11-inventory-stacks/sem-1-lab-11-inventory-stacks.csproj" />
+  <Project Path="sem-1-lab-11-inventory-stacks/sem-1-lab-11-tests/sem-1-lab-11-tests.csproj" />
+  <Project Path="sem-1-lab-12-game-world/sem-1-lab-12-game-world/sem-1-lab-12-game-world.csproj" />
+  <Project Path="sem-1-lab-12-game-world/sem-1-lab-12-tests/sem-1-lab-12-tests.csproj" />
+</Solution>
